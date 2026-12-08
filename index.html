@@ -11,6 +11,23 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			/* Compact header, so the projects are visible without scrolling. */
+			#intro { min-height: 0; }
+
+			/* main.js fades the intro out once the projects scroll into view; keep the title visible. */
+			#intro.hidden { opacity: 1; visibility: visible; transform: none; pointer-events: auto; }
+
+			@media screen and (min-width: 737px) {
+				#intro { padding: 4.5rem 4rem 3rem 4rem; }
+				#intro h1 { font-size: 3.5rem; margin-bottom: 0; }
+			}
+
+			/* From this width up, the nav bar overlaps the bottom 4rem of the intro. */
+			@media screen and (min-width: 981px) {
+				#intro { padding-bottom: 6.5rem; }
+			}
+		</style>
 	</head>
 	<body class="is-preload">
 
@@ -19,10 +36,7 @@
 
 			<!-- Intro -->
 			<div id="intro">
-				<h1>Welcome to My<br>Portfolio</h1>
-				<ul class="actions">
-					<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Explore</a></li>
-				</ul>
+				<h1>Welcome to My Portfolio</h1>
 			</div>
 
 			<!-- Navigation -->
